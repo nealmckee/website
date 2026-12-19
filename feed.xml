@@ -3,7 +3,7 @@
     <title>Neal McKee</title>
     <link href="https://nealmckee.github.io/website/feed.xml" rel="self" />
     <link href="https://nealmckee.github.io/website" />
-    <updated>2025-06-02T17:06:04+02:00</updated>
+    <updated>2026-12-19T16:06:16+01:00</updated>
     <author>
         <name>Neal McKee</name>
     </author>
@@ -27,7 +27,7 @@
         <content></content>
     </entry>
     <entry>
-        <title>SwarmViz: Integrating Visual and Quantitative Analysis of Collective Movement</title>
+        <title>SwarmViz: Exploring Collective Movement Data</title>
         <author>
             <name>Neal McKee</name>
         </author>
@@ -39,10 +39,10 @@
             <category term="Intelligence"/>
 
         <updated>2025-04-26T22:26:53+02:00</updated>
-            <summary>
+            <summary type="html">
                 <![CDATA[
                         <img src="https://nealmckee.github.io/website/media/posts/74/interface.png" alt="" />
-                    During a lab rotation for my Computational Neuroscience MSc at the BCCN&hellip;
+                    Figure 2: A modified Thymio robot. The camera module is on the&hellip;
                 ]]>
             </summary>
         <content></content>
